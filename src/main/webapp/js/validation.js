@@ -8,7 +8,7 @@ function validateForm() {
         showError('maMatBang', 'Mã mặt bằng không được để trống');
         isValid = false;
     } else if (!maMbPattern.test(maMatBang)) {
-        showError('maMatBang', 'Định dạng không hợp lệ (Ví dụ: MB0-01-A)');
+        showError('maMatBang', 'Định dạng không hợp lệ (Ví dụ: MB1-AA-01)');
         isValid = false;
     }
 

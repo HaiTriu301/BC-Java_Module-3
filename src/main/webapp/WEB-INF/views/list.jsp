@@ -64,8 +64,8 @@
           <select class="form-select" id="loaiVanPhong" name="loaiVanPhong">
             <option value="">-- Chọn loại --</option>
             <option value="Cho thuê">Cho thuê</option>
-            <option value="Trưởng">Trưởng</option>
-            <option value="Trợ">Trợ</option>
+            <option value="Hạ tầng">Hạ tầng</option>
+            <option value="Đầy đủ">Đầy đủ</option>
           </select>
         </div>
         <div class="col-md-4">

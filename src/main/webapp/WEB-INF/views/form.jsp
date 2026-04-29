@@ -60,7 +60,7 @@
         <div class="col-md-6 mb-3">
           <label for="maMatBang" class="form-label required">Mã Mặt Bằng</label>
           <input type="text" class="form-control" id="maMatBang" name="maMatBang"
-                 placeholder="Ví dụ: MB001" required>
+                 placeholder="Ví dụ: MB1-AA-01" required>
           <small class="text-muted">Định dạng: XXX-XX-XX với X là số hoặc chữ cái việt hoa</small>
           <div class="invalid-feedback" id="maMatBangError"></div>
         </div>
@@ -79,8 +79,8 @@
           <select class="form-select" id="trangThai" name="trangThai" required>
             <option value="">-- Chọn trạng thái --</option>
             <option value="Trống">Trống</option>
-            <option value="Có người">Có người</option>
-            <option value="Dừy du">Dừy du</option>
+            <option value="Hạ tầng">Hạ tầng</option>
+            <option value="Đầy đủ">Đầy đủ</option>
           </select>
           <div class="invalid-feedback" id="trangThaiError"></div>
         </div>
@@ -97,9 +97,8 @@
         <label for="loaiVanPhong" class="form-label required">Loại Văn Phòng</label>
         <select class="form-select" id="loaiVanPhong" name="loaiVanPhong" required>
           <option value="">-- Chọn loại --</option>
-          <option value="Cho thuê">Cho thuê</option>
-          <option value="Trưởng">Trưởng</option>
-          <option value="Trợ">Trợ</option>
+          <option value="Văn phòng chia sẻ">Văn phòng cho chia sẻ</option>
+          <option value="Văn phòng trọn gói">Văn phòng trọn gói</option>
         </select>
         <div class="invalid-feedback" id="loaiVanPhongError"></div>
       </div>
