@@ -3,7 +3,7 @@ function validateForm() {
     clearErrors();
 
     const maMatBang = document.getElementById('maMatBang').value;
-    const maMbPattern = /^[A-Z0-9]{2,}$/;
+    const maMbPattern = /^[A-Z0-9]{2,}(-[A-Z0-9]{2,})*$/;
     if (!maMatBang) {
         showError('maMatBang', 'Mã mặt bằng không được để trống');
         isValid = false;
