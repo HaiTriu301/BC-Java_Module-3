@@ -12,6 +12,7 @@ function validateForm() {
         isValid = false;
     }
 
+
     const dienTich = parseFloat(document.getElementById('dienTich').value);
     if (!dienTich) {
         showError('dienTich', 'Diện tích không được để trống');
@@ -76,8 +77,12 @@ function validateForm() {
     }
 
     if (isValid) {
-        document.getElementById('matBangForm').submit();
+        checkMaMatBangExists(maMatBang);
     }
+}
+
+function checkMaMatBangExists(maMatBang) {
+    document.getElementById('matBangForm').submit();
 }
 
 function showError(fieldId, message) {

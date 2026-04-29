@@ -20,8 +20,10 @@ public class MatBangService {
     }
 
     public boolean add(MatBang matBang) {
-        // Validate
         if (matBang.getMaMatBang() == null || matBang.getMaMatBang().isEmpty()) {
+            return false;
+        }
+        if (matBangDAO.isMaMatBangExists(matBang.getMaMatBang())) {
             return false;
         }
         if (matBang.getDienTich() <= 0) {
@@ -35,5 +37,9 @@ public class MatBangService {
 
     public boolean delete(int id) {
         return matBangDAO.delete(id);
+    }
+
+    public boolean isMaMatBangExists(String maMatBang) {
+        return matBangDAO.isMaMatBangExists(maMatBang);
     }
 }

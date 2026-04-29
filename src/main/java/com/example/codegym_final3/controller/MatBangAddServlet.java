@@ -46,7 +46,11 @@ public class MatBangAddServlet extends HttpServlet {
             if (service.add(matBang)) {
                 response.sendRedirect(request.getContextPath() + "/mat-bang");
             } else {
-                request.setAttribute("error", "Thêm mặt bằng thất bại!");
+                if (service.isMaMatBangExists(maMatBang)) {
+                    request.setAttribute("error", "Mã mặt bằng '" + maMatBang + "' đã tồn tại! Vui lòng chọn mã khác.");
+                } else {
+                    request.setAttribute("error", "Thêm mặt bằng thất bại! Vui lòng kiểm tra lại dữ liệu.");
+                }
                 request.getRequestDispatcher("/WEB-INF/views/form.jsp").forward(request, response);
             }
         } catch (Exception e) {
